@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="./src/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-gray-800 text-white font-press-start">
+    <div id="app" class="container mx-auto p-4 text-xs md:text-sm">
+      <header class="flex justify-between items-center mb-8">
+        <h1 class="text-2xl md:text-4xl">Pokédex</h1>
+        <a href="battle.html" class="text-blue-400 hover:text-white">BATTLE ARENA &rarr;</a>
+      </header>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+        <input type="text" id="search-bar" placeholder="Search a Pokemon..." class="w-full p-3 bg-gray-900 border-4 border-gray-600 focus:border-blue-400 outline-none rounded-lg">
+        <select id="type-filter" class="w-full p-3 bg-gray-900 border-4 border-gray-600 focus:border-blue-400 outline-none rounded-lg">
+          <option value="all">All Types</option>
+          </select>
+      </div>
+
+      <div id="pokedex-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4">
+        </div>
+
+      <div id="loader" class="text-center my-8">
+        <p>Loading Pokémon...</p>
+      </div>
+    </div>
+
+    <div id="modal" class="fixed inset-0 bg-black bg-opacity-75 hidden items-center justify-center z-50 p-4">
+      <div id="modal-content" class="bg-gray-900 border-4 border-gray-600 rounded-lg p-6 relative w-full max-w-lg text-white">
+        <button id="modal-close" class="absolute top-2 right-4 text-red-500 hover:text-white text-2xl">
+          &times;
+        </button>
+        <div id="modal-body" class="mt-4">
+          </div>
+      </div>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
