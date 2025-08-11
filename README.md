@@ -3,6 +3,7 @@ Pokédex & Battle Arena
 A modern, feature-rich Pokédex web application built with HTML, Tailwind CSS, and TypeScript, powered by Vite. Browse, search, and filter through hundreds of Pokémon, view detailed stats, and test their strength in a turn-based Battle Arena!
 
 This project leverages the extensive PokeAPI to provide comprehensive data for all Pokémon.
+
 ✨ Features
 
     Interactive Pokédex: Browse all 151 first gen Pokémons.
