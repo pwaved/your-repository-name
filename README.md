@@ -1,10 +1,10 @@
-Pokédex & Battle Arena
+# Pokédex & Battle Arena
 
 A modern, feature-rich Pokédex web application built with HTML, Tailwind CSS, and TypeScript, powered by Vite. Browse, search, and filter through hundreds of Pokémon, view detailed stats, and test their strength in a turn-based Battle Arena!
 
 This project leverages the extensive PokeAPI to provide comprehensive data for all Pokémon.
 
-✨ Features
+ # Features
 
     Interactive Pokédex: Browse all 151 first gen Pokémons.
 
@@ -26,7 +26,7 @@ This project leverages the extensive PokeAPI to provide comprehensive data for a
 
     Retro Pokémon Theme: Styled with the "Press Start 2P" font and a color scheme reminiscent of classic Pokémon games.
 
-🛠️ Tech Stack
+ # Tech Stack
 
     Frontend: HTML5, TypeScript
 
@@ -38,7 +38,7 @@ This project leverages the extensive PokeAPI to provide comprehensive data for a
 
     Font: Press Start 2P from Google Fonts
 
-🚀 Getting Started
+# Getting Started
 
 Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
 Prerequisites
@@ -58,21 +58,19 @@ Installation
 
     npm install
 
-Running the Application
+# Running the Application
 
 Once the dependencies are installed, you can run the development server:
 
 npm run dev
 
 This will start the Vite development server, and you can view the application by navigating to http://localhost:5173 (or the port specified in your terminal) in your web browser.
-🖼️ Screenshots
 
 
-
-Pokédex View
+# Pokédex View
 
 Battle Arena
-🔮 Future Improvements
+  Future Improvements
 
     [ ] Add animations and sound effects to the Battle Arena for a more immersive experience.
 
